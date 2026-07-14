@@ -1,0 +1,787 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009ABAB29D6780F50DB0AC95 /* OpenCodeMonCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		04A2E1E6B39CF9B7A262AF86 /* FloatingWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891939C7B47DCFA99D087A93 /* FloatingWidgetView.swift */; };
+		0A71FD86A66AB5825B34F2B9 /* UsageModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1294AA6B5302A9B6B74F737F /* UsageModels.swift */; };
+		1570A5117DC305BB31D6D835 /* FloatingPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D49F066FA38FA8433880940 /* FloatingPanelController.swift */; };
+		15D1592CEAD3BB4B403132C0 /* MenuBarMiniBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449404E37B9681B1098F284D /* MenuBarMiniBar.swift */; };
+		38AB4F9687E20390A4402D77 /* UpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8389BA0F9C75D6B0AB697FA /* UpdateChecker.swift */; };
+		3C06357A317DB0BA144F1B47 /* UsageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34E1D95597190A1990D573BE /* UsageStore.swift */; };
+		3D3C04C9B3CAD78CA78400F2 /* OpenCodeMonCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		41DB5882F6A32680945F8D19 /* UsageBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C1A14A2C2206F4ECC81BF9 /* UsageBar.swift */; };
+		57F56A4CAA76AB0CA9BFD693 /* OpenCodeMonWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C7A024EDE2F31F2CC5E107 /* OpenCodeMonWidget.swift */; };
+		589B1CE85817B08017490CB3 /* UsageColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8774E8DF498A0D0194917C80 /* UsageColor.swift */; };
+		673262D4D1122C36EB431E6A /* SharedUsageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5173ECE5C76549C6F4B43C5C /* SharedUsageCache.swift */; };
+		70E68FCEED144D20208E6DE6 /* OpenCodeMonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB009BEF50476254C74A412 /* OpenCodeMonApp.swift */; };
+		7711FA5D9C694DB81202F3DE /* OpenCodeMonCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */; };
+		9165FD2968DC5DF77E669BD1 /* UsageDatabaseReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C2ACD098AA460D3F82D752 /* UsageDatabaseReader.swift */; };
+		AA6517E8FCECD24AB5773FD2 /* OpenCodeMonCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */; };
+		AD35FE16ECE487C76D614A3F /* OpenCodeMonCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */; };
+		B2E0773E0EEA17D400C37D50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2FB2A71502347D5AAF51AC5 /* Assets.xcassets */; };
+		B3659E9420524A5981D0FAE4 /* OpenCodeLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D551D3AD23D6848C4D1BBD03 /* OpenCodeLocator.swift */; };
+		C3E12F284B7C7341450CD58C /* MenuPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F9E8BF1638DE90B7F34010 /* MenuPanelView.swift */; };
+		C4A1E32F4EBC2A2D0678EC8B /* OpenCodeMonWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BAE166FB643D0D555959037 /* OpenCodeMonWidgetView.swift */; };
+		C87CE4201129293FA3372063 /* OpenCodeMonWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AB6CFACC9A309F4C278482DA /* OpenCodeMonWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D6AC696760A4C1330FFBECAB /* LoginItemManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098613BE8E0A87826874C25E /* LoginItemManager.swift */; };
+		F6AFBF97BFB55ED67863BD9F /* UsageModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C473B9F3702721402DED8BDA /* UsageModelsTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		02C2F4593ABCCE210BE878DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2F55F32E88935E1A19E9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCEE990FE3DC09AFCB6F7C67;
+			remoteInfo = OpenCodeMonCore;
+		};
+		05F43AE69AE2C9B6B3D97692 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2F55F32E88935E1A19E9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCEE990FE3DC09AFCB6F7C67;
+			remoteInfo = OpenCodeMonCore;
+		};
+		3557DD0F9C73BAA64DED1D77 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2F55F32E88935E1A19E9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCEE990FE3DC09AFCB6F7C67;
+			remoteInfo = OpenCodeMonCore;
+		};
+		6B2E691286333C721CB51D63 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2F55F32E88935E1A19E9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 46FEAD940C44227E097B7A7B;
+			remoteInfo = OpenCodeMon;
+		};
+		B3A62369C03C051AB254FD6C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2F55F32E88935E1A19E9DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 41ECE17910B1A38757AC0233;
+			remoteInfo = OpenCodeMonWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		275CA76148832FEC83885990 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3D3C04C9B3CAD78CA78400F2 /* OpenCodeMonCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E66AE5DAD98FD88961D4125 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				009ABAB29D6780F50DB0AC95 /* OpenCodeMonCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F236EB091DAE06038CA1405C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C87CE4201129293FA3372063 /* OpenCodeMonWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08F9E8BF1638DE90B7F34010 /* MenuPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPanelView.swift; sourceTree = "<group>"; };
+		098613BE8E0A87826874C25E /* LoginItemManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemManager.swift; sourceTree = "<group>"; };
+		0BAE166FB643D0D555959037 /* OpenCodeMonWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCodeMonWidgetView.swift; sourceTree = "<group>"; };
+		0EF937B7735C75FA9A69AD9D /* OpenCodeMonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpenCodeMonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1294AA6B5302A9B6B74F737F /* UsageModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageModels.swift; sourceTree = "<group>"; };
+		12C7A024EDE2F31F2CC5E107 /* OpenCodeMonWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCodeMonWidget.swift; sourceTree = "<group>"; };
+		2D49F066FA38FA8433880940 /* FloatingPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanelController.swift; sourceTree = "<group>"; };
+		34E1D95597190A1990D573BE /* UsageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageStore.swift; sourceTree = "<group>"; };
+		449404E37B9681B1098F284D /* MenuBarMiniBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarMiniBar.swift; sourceTree = "<group>"; };
+		45C2ACD098AA460D3F82D752 /* UsageDatabaseReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageDatabaseReader.swift; sourceTree = "<group>"; };
+		5173ECE5C76549C6F4B43C5C /* SharedUsageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedUsageCache.swift; sourceTree = "<group>"; };
+		5AB009BEF50476254C74A412 /* OpenCodeMonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCodeMonApp.swift; sourceTree = "<group>"; };
+		807E5B6586DD35C20F45B35A /* OpenCodeMon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenCodeMon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8774E8DF498A0D0194917C80 /* UsageColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageColor.swift; sourceTree = "<group>"; };
+		891939C7B47DCFA99D087A93 /* FloatingWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWidgetView.swift; sourceTree = "<group>"; };
+		AB6CFACC9A309F4C278482DA /* OpenCodeMonWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpenCodeMonWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C473B9F3702721402DED8BDA /* UsageModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageModelsTests.swift; sourceTree = "<group>"; };
+		D2C1A14A2C2206F4ECC81BF9 /* UsageBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageBar.swift; sourceTree = "<group>"; };
+		D2FB2A71502347D5AAF51AC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D551D3AD23D6848C4D1BBD03 /* OpenCodeLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCodeLocator.swift; sourceTree = "<group>"; };
+		EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OpenCodeMonCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8389BA0F9C75D6B0AB697FA /* UpdateChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateChecker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9054DDAC30207E27F7F2B965 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA6517E8FCECD24AB5773FD2 /* OpenCodeMonCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5DF861A4BD985CEE1D2F456 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD35FE16ECE487C76D614A3F /* OpenCodeMonCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEB45090D99B5D727939647F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7711FA5D9C694DB81202F3DE /* OpenCodeMonCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		139313C4EEA12533B90F6B30 /* OpenCodeMonCore */ = {
+			isa = PBXGroup;
+			children = (
+				449404E37B9681B1098F284D /* MenuBarMiniBar.swift */,
+				D551D3AD23D6848C4D1BBD03 /* OpenCodeLocator.swift */,
+				5173ECE5C76549C6F4B43C5C /* SharedUsageCache.swift */,
+				D2C1A14A2C2206F4ECC81BF9 /* UsageBar.swift */,
+				8774E8DF498A0D0194917C80 /* UsageColor.swift */,
+				45C2ACD098AA460D3F82D752 /* UsageDatabaseReader.swift */,
+				1294AA6B5302A9B6B74F737F /* UsageModels.swift */,
+			);
+			path = OpenCodeMonCore;
+			sourceTree = "<group>";
+		};
+		1F7451F884475904F64D3606 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3C66A24AA72C28885DC88608 /* OpenCodeMon */,
+				89986AAA8404C9CA05873383 /* OpenCodeMonApp */,
+				139313C4EEA12533B90F6B30 /* OpenCodeMonCore */,
+				D0C9E224E10F697E66913600 /* OpenCodeMonWidget */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		3C66A24AA72C28885DC88608 /* OpenCodeMon */ = {
+			isa = PBXGroup;
+			children = (
+				2D49F066FA38FA8433880940 /* FloatingPanelController.swift */,
+				891939C7B47DCFA99D087A93 /* FloatingWidgetView.swift */,
+				098613BE8E0A87826874C25E /* LoginItemManager.swift */,
+				08F9E8BF1638DE90B7F34010 /* MenuPanelView.swift */,
+				5AB009BEF50476254C74A412 /* OpenCodeMonApp.swift */,
+				F8389BA0F9C75D6B0AB697FA /* UpdateChecker.swift */,
+				34E1D95597190A1990D573BE /* UsageStore.swift */,
+			);
+			path = OpenCodeMon;
+			sourceTree = "<group>";
+		};
+		6F02A986A5A61B11DB03E13C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				807E5B6586DD35C20F45B35A /* OpenCodeMon.app */,
+				EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */,
+				0EF937B7735C75FA9A69AD9D /* OpenCodeMonTests.xctest */,
+				AB6CFACC9A309F4C278482DA /* OpenCodeMonWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89986AAA8404C9CA05873383 /* OpenCodeMonApp */ = {
+			isa = PBXGroup;
+			children = (
+				D2FB2A71502347D5AAF51AC5 /* Assets.xcassets */,
+			);
+			path = OpenCodeMonApp;
+			sourceTree = "<group>";
+		};
+		B6D0BD299DC3AAADE8A8F3ED /* OpenCodeMonTests */ = {
+			isa = PBXGroup;
+			children = (
+				C473B9F3702721402DED8BDA /* UsageModelsTests.swift */,
+			);
+			path = OpenCodeMonTests;
+			sourceTree = "<group>";
+		};
+		C60FE0A9E9F97AE10982CD06 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B6D0BD299DC3AAADE8A8F3ED /* OpenCodeMonTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		CD315227613F8D80760C5C0B = {
+			isa = PBXGroup;
+			children = (
+				1F7451F884475904F64D3606 /* Sources */,
+				C60FE0A9E9F97AE10982CD06 /* Tests */,
+				6F02A986A5A61B11DB03E13C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0C9E224E10F697E66913600 /* OpenCodeMonWidget */ = {
+			isa = PBXGroup;
+			children = (
+				12C7A024EDE2F31F2CC5E107 /* OpenCodeMonWidget.swift */,
+				0BAE166FB643D0D555959037 /* OpenCodeMonWidgetView.swift */,
+			);
+			path = OpenCodeMonWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		41ECE17910B1A38757AC0233 /* OpenCodeMonWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C44C236277AFDA471DEA468 /* Build configuration list for PBXNativeTarget "OpenCodeMonWidget" */;
+			buildPhases = (
+				27D7C44A9C14AFFDAF042E54 /* Sources */,
+				C5DF861A4BD985CEE1D2F456 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2A249AC16CA39B492A21A80 /* PBXTargetDependency */,
+			);
+			name = OpenCodeMonWidget;
+			packageProductDependencies = (
+			);
+			productName = OpenCodeMonWidget;
+			productReference = AB6CFACC9A309F4C278482DA /* OpenCodeMonWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		46FEAD940C44227E097B7A7B /* OpenCodeMon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE415C0094BC19EE3B9F77DD /* Build configuration list for PBXNativeTarget "OpenCodeMon" */;
+			buildPhases = (
+				2A630ECF73353E8BDE54F78F /* Sources */,
+				809FF823265E03627D8F04AC /* Resources */,
+				9054DDAC30207E27F7F2B965 /* Frameworks */,
+				F236EB091DAE06038CA1405C /* Embed Foundation Extensions */,
+				9E66AE5DAD98FD88961D4125 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EAC24BDFAFBEBAFB3511F1BA /* PBXTargetDependency */,
+				A69C6E177280C6B88317C4F8 /* PBXTargetDependency */,
+			);
+			name = OpenCodeMon;
+			packageProductDependencies = (
+			);
+			productName = OpenCodeMon;
+			productReference = 807E5B6586DD35C20F45B35A /* OpenCodeMon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4A677E551D5FBD4034195A4F /* OpenCodeMonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2BDF62EB1841501105526F0 /* Build configuration list for PBXNativeTarget "OpenCodeMonTests" */;
+			buildPhases = (
+				10DB94BE7F8B160A4D4E82AC /* Sources */,
+				EEB45090D99B5D727939647F /* Frameworks */,
+				275CA76148832FEC83885990 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B73D223BA46B464A88B26896 /* PBXTargetDependency */,
+				0FE84ECC5249D765B9912174 /* PBXTargetDependency */,
+			);
+			name = OpenCodeMonTests;
+			packageProductDependencies = (
+			);
+			productName = OpenCodeMonTests;
+			productReference = 0EF937B7735C75FA9A69AD9D /* OpenCodeMonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CCEE990FE3DC09AFCB6F7C67 /* OpenCodeMonCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48E4DBA83345A4D204BAE271 /* Build configuration list for PBXNativeTarget "OpenCodeMonCore" */;
+			buildPhases = (
+				31CA7017B4ACDEC1BA933A16 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenCodeMonCore;
+			packageProductDependencies = (
+			);
+			productName = OpenCodeMonCore;
+			productReference = EB16E49D6183AEDA4249B335 /* OpenCodeMonCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2F55F32E88935E1A19E9DBA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = B21FEA5F0DCDC39ED7976B68 /* Build configuration list for PBXProject "OpenCodeMon" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CD315227613F8D80760C5C0B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6F02A986A5A61B11DB03E13C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				46FEAD940C44227E097B7A7B /* OpenCodeMon */,
+				CCEE990FE3DC09AFCB6F7C67 /* OpenCodeMonCore */,
+				4A677E551D5FBD4034195A4F /* OpenCodeMonTests */,
+				41ECE17910B1A38757AC0233 /* OpenCodeMonWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		809FF823265E03627D8F04AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2E0773E0EEA17D400C37D50 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10DB94BE7F8B160A4D4E82AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AFBF97BFB55ED67863BD9F /* UsageModelsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27D7C44A9C14AFFDAF042E54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57F56A4CAA76AB0CA9BFD693 /* OpenCodeMonWidget.swift in Sources */,
+				C4A1E32F4EBC2A2D0678EC8B /* OpenCodeMonWidgetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2A630ECF73353E8BDE54F78F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1570A5117DC305BB31D6D835 /* FloatingPanelController.swift in Sources */,
+				04A2E1E6B39CF9B7A262AF86 /* FloatingWidgetView.swift in Sources */,
+				D6AC696760A4C1330FFBECAB /* LoginItemManager.swift in Sources */,
+				C3E12F284B7C7341450CD58C /* MenuPanelView.swift in Sources */,
+				70E68FCEED144D20208E6DE6 /* OpenCodeMonApp.swift in Sources */,
+				38AB4F9687E20390A4402D77 /* UpdateChecker.swift in Sources */,
+				3C06357A317DB0BA144F1B47 /* UsageStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31CA7017B4ACDEC1BA933A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15D1592CEAD3BB4B403132C0 /* MenuBarMiniBar.swift in Sources */,
+				B3659E9420524A5981D0FAE4 /* OpenCodeLocator.swift in Sources */,
+				673262D4D1122C36EB431E6A /* SharedUsageCache.swift in Sources */,
+				41DB5882F6A32680945F8D19 /* UsageBar.swift in Sources */,
+				589B1CE85817B08017490CB3 /* UsageColor.swift in Sources */,
+				9165FD2968DC5DF77E669BD1 /* UsageDatabaseReader.swift in Sources */,
+				0A71FD86A66AB5825B34F2B9 /* UsageModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0FE84ECC5249D765B9912174 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 46FEAD940C44227E097B7A7B /* OpenCodeMon */;
+			targetProxy = 6B2E691286333C721CB51D63 /* PBXContainerItemProxy */;
+		};
+		A69C6E177280C6B88317C4F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 41ECE17910B1A38757AC0233 /* OpenCodeMonWidget */;
+			targetProxy = B3A62369C03C051AB254FD6C /* PBXContainerItemProxy */;
+		};
+		B73D223BA46B464A88B26896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCEE990FE3DC09AFCB6F7C67 /* OpenCodeMonCore */;
+			targetProxy = 3557DD0F9C73BAA64DED1D77 /* PBXContainerItemProxy */;
+		};
+		EAC24BDFAFBEBAFB3511F1BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCEE990FE3DC09AFCB6F7C67 /* OpenCodeMonCore */;
+			targetProxy = 02C2F4593ABCCE210BE878DB /* PBXContainerItemProxy */;
+		};
+		F2A249AC16CA39B492A21A80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCEE990FE3DC09AFCB6F7C67 /* OpenCodeMonCore */;
+			targetProxy = 05F43AE69AE2C9B6B3D97692 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10CE666ED119345D4B5CF794 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Support/OpenCodeMonCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.core;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		15C9BAD56BEB4A6F83B8B151 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Support/OpenCodeMon.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Support/OpenCodeMon-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LSUIElement = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.app;
+				PRODUCT_NAME = OpenCodeMon;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		268948ACE9C108826B02D7A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Support/OpenCodeMonCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.core;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		2AAF7C60E5C25A8661D9AC26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Support/OpenCodeMonWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Support/OpenCodeMonWidget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.app.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A8058AFF7742827E75B95181 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.OpenCodeMonTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenCodeMon.app/Contents/MacOS/OpenCodeMon";
+			};
+			name = Debug;
+		};
+		AED464237731493FAEEE2031 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B571251EFEFA40CE3EF96FCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Support/OpenCodeMon.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Support/OpenCodeMon-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LSUIElement = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.app;
+				PRODUCT_NAME = OpenCodeMon;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B6F767FDDD6444306F566772 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Support/OpenCodeMonWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Support/OpenCodeMonWidget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.app.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		B8A28B65A266CD36C975403B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opencodemon.OpenCodeMonTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenCodeMon.app/Contents/MacOS/OpenCodeMon";
+			};
+			name = Release;
+		};
+		F248C9D5D6D72B43C343598F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		48E4DBA83345A4D204BAE271 /* Build configuration list for PBXNativeTarget "OpenCodeMonCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				268948ACE9C108826B02D7A7 /* Debug */,
+				10CE666ED119345D4B5CF794 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C44C236277AFDA471DEA468 /* Build configuration list for PBXNativeTarget "OpenCodeMonWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AAF7C60E5C25A8661D9AC26 /* Debug */,
+				B6F767FDDD6444306F566772 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B21FEA5F0DCDC39ED7976B68 /* Build configuration list for PBXProject "OpenCodeMon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AED464237731493FAEEE2031 /* Debug */,
+				F248C9D5D6D72B43C343598F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C2BDF62EB1841501105526F0 /* Build configuration list for PBXNativeTarget "OpenCodeMonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8058AFF7742827E75B95181 /* Debug */,
+				B8A28B65A266CD36C975403B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CE415C0094BC19EE3B9F77DD /* Build configuration list for PBXNativeTarget "OpenCodeMon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15C9BAD56BEB4A6F83B8B151 /* Debug */,
+				B571251EFEFA40CE3EF96FCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2F55F32E88935E1A19E9DBA /* Project object */;
+}

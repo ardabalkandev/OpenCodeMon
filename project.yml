@@ -1,0 +1,72 @@
+name: OpenCodeMon
+options:
+  bundleIdPrefix: com.opencodemon
+  deploymentTarget:
+    macOS: "14.0"
+  groupSortPosition: top
+  createIntermediateGroups: true
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+
+targets:
+  OpenCodeMonCore:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/OpenCodeMonCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.opencodemon.core
+        INFOPLIST_FILE: Support/OpenCodeMonCore-Info.plist
+        SKIP_INSTALL: "YES"
+
+  OpenCodeMon:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/OpenCodeMon
+      - path: Sources/OpenCodeMonApp/Assets.xcassets
+    dependencies:
+      - target: OpenCodeMonCore
+        embed: true
+      - target: OpenCodeMonWidget
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.opencodemon.app
+        INFOPLIST_FILE: Support/OpenCodeMon-Info.plist
+        CODE_SIGN_ENTITLEMENTS: Support/OpenCodeMon.entitlements
+        PRODUCT_NAME: OpenCodeMon
+        LSUIElement: "YES"
+        GENERATE_INFOPLIST_FILE: "NO"
+
+  OpenCodeMonWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Sources/OpenCodeMonWidget
+    dependencies:
+      - target: OpenCodeMonCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.opencodemon.app.widget
+        INFOPLIST_FILE: Support/OpenCodeMonWidget-Info.plist
+        CODE_SIGN_ENTITLEMENTS: Support/OpenCodeMonWidget.entitlements
+        NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        GENERATE_INFOPLIST_FILE: "NO"
+        SKIP_INSTALL: "YES"
+
+  OpenCodeMonTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/OpenCodeMonTests
+    dependencies:
+      - target: OpenCodeMonCore
+      - target: OpenCodeMon
+        link: false
